@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <style>
+        * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #dad8d8;
+}
+
+.login-card {
+    background-image:linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    width: 90%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.822);
+}
+
+.login-card h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color:whitesmoke;
+    font-family: "Gravitas One", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #dcdde1;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4070f4;
+    box-shadow: 0 0 0 2px rgba(64, 112, 244, 0.15);
+}
+
+.button {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-left: 130px;
+    margin-top:10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #134ce7;
+    color:white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.219);
+    transition: background-color 1s,color 1s,transform 1s;
+}
+
+.button:hover {
+    background-color:pink;
+    color: black;
+    transform: translateY(-2px);
+}
+.input-group {
+    position: relative;
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 10px 10px 45px;
+    border-radius: 8px;
+    border: 1px solid #dcdde1;
+    font-size: 14px;
+}
+
+.input-group .icon {
+    position: absolute;
+    left: 14px;
+    top: 35%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    opacity: 0.6;
+    pointer-events: none; 
+}        
+    </style>
+</head>
+<body>
+    <section class="login-card">
+        <h1> Login </h1>
+        <form>
+            <div class="input-group">
+    <img src="people.png" class="icon" alt="user">
+            <input class= "p" type="text" placeholder="Enter the user name" required><br></div>
+           <div class="input-group">
+    <img src="show.png" class="icon" alt="lock">
+            <input  class="v" type="password" placeholder="Enter the password" required></div>
+            <a href="index.html"><input class="button" type="button" value="Login"></a>
+        </form>
+    </section>
+</body>
+</html>

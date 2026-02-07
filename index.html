@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Public Speaking - Professional Training & Resources</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Public Speak🎤ng Academy</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero" id="home">
+        <h2>Master the Art of Public Speaking</h2>
+        <p>Transform your communication skills and captivate any audience with confidence, clarity, and charisma.</p>
+    </div>
+
+    <div class="container">
+        <section id="videos">
+            <h2>Featured Training Videos</h2>
+            <p>Watch our expert tutorials and learn proven techniques for powerful public speaking.</p>
+            
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <h3>Introduction to Public Speaking</h3>
+                    <video controls poster="public-speaker.jpg">
+                        <source src="sample-video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <p style="margin-top: 1rem; color: #666;">Learn the fundamentals of effective public speaking and overcome stage fright.</p>
+                </div>
+
+                <div class="video-wrapper">
+                    <h3>TED Talk: The Secret to Great Communication</h3>
+                    <video controls poster="ted talks.png"><Source src="videoplayback.mp4" type="video/mp4"></video>
+                </div>
+            </div>
+        </section>
+        <section id="courses">
+            <h2>Available Courses</h2>
+            <p>Choose from our comprehensive range of public speaking courses designed for all skill levels.</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Duration</th>
+                        <th>Level</th>
+                        <th>Price</th>
+                        <th>Enrollment</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Fundamentals of Public Speaking</td>
+                        <td>4 Weeks</td>
+                        <td>Beginner</td>
+                        <td>₹199</td>
+                        <td><a href="#contact">Enroll Now</a></td>
+                    </tr>
+                    <tr>
+                        <td>Advanced Presentation Skills</td>
+                        <td>6 Weeks</td>
+                        <td>Intermediate</td>
+                        <td>₹299</td>
+                        <td><a href="#contact">Enroll Now</a></td>
+                    </tr>
+                    <tr>
+                        <td>Executive Communication Mastery</td>
+                        <td>8 Weeks</td>
+                        <td>Advanced</td>
+                        <td>₹499</td>
+                        <td><a href="#contact">Enroll Now</a></td>
+                    </tr>
+                    <tr>
+                        <td>Storytelling for Impact</td>
+                        <td>5 Weeks</td>
+                        <td>Intermediate</td>
+                        <td>₹249</td>
+                        <td><a href="#contact">Enroll Now</a></td>
+                    </tr>
+                    <tr>
+                        <td>Overcoming Stage Fright</td>
+                        <td>3 Weeks</td>
+                        <td>Beginner</td>
+                        <td>₹149</td>
+                        <td><a href="#contact">Enroll Now</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="resources">
+            <h2>Additional Resources</h2>
+            <p>Explore our curated collection of articles, books, and tools to enhance your speaking skills.</p>
+            
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h3>📚 Recommended Books</h3>
+                    <p>Top books on public speaking and presentation skills.</p>
+                    <a href="https://www.amazon.com/s?k=public+speaking+books" target="_blank">Browse Books →</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>🎯 Practice Tools</h3>
+                    <p>Online tools and apps to practice your speaking skills.</p>
+                    <a href="https://www.toastmasters.org" target="_blank">Visit Toastmasters →</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>📝 Speech Templates</h3>
+                    <p>Download free templates for various speech types.</p>
+                    <a href="#contact">Request Templates →</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>🎬 TED Talks Collection</h3>
+                    <p>Watch inspiring TED talks on communication.</p>
+                    <a href="https://www.ted.com/talks?topics%5B%5D=communication" target="_blank">Watch Now →</a>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Get in Touch</h2>
+            <p>Ready to start your public speaking journey? Fill out the form below and we'll get back to you within 24 hours.</p>
+            
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="email@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+91 324569809">
+                </div>
+                
+                <div class="form-group">
+                    <label for="course">Interested Course *</label>
+                    <select id="course" name="course" required>
+                        <option value="">-- Select a Course --</option>
+                        <option value="fundamentals">Fundamentals of Public Speaking</option>
+                        <option value="advanced">Advanced Presentation Skills</option>
+                        <option value="executive">Executive Communication Mastery</option>
+                        <option value="storytelling">Storytelling for Impact</option>
+                        <option value="stage-fear">Overcoming Stage Fright</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="experience">Current Experience Level *</label>
+                    <select id="experience" name="experience" required>
+                        <option value="">-- Select Level --</option>
+                        <option value="beginner">Beginner - No prior experience</option>
+                        <option value="intermediate">Intermediate - Some experience</option>
+                        <option value="advanced">Advanced - Frequent speaker</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Tell us about your goals and what you'd like to achieve..."></textarea>
+                </div>
+                
+                <button type="submit">Submit Application</button>
+            </form>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2026 Public Speaking Academy. All rights reserved.</p>
+        <p>Follow us on: 
+            <a href="#" style="color: white; margin: 0 10px;">LinkedIn</a> | 
+            <a href="#" style="color: white; margin: 0 10px;">Twitter</a> | 
+            <a href="#" style="color: white; margin: 0 10px;">YouTube</a>
+        </p>
+    </footer>
+</body>
+</html>
